@@ -21,7 +21,7 @@ jobs:
       # judged against heart's main, work on dev against heart's dev.
       - uses: actions/checkout@v7
         with:
-          repository: BaoTNguyen/heart
+          repository: BaoTNguyen/heart-python
           ref: ${{ github.base_ref == 'main' && 'main' || 'dev' }}
           path: heart
 

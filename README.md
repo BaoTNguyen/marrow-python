@@ -1,6 +1,6 @@
 # About
 
-marrow is part of [vascular](https://github.com/BaoTNguyen/vascular), the software factory
+marrow is part of [vascular](https://github.com/BaoTNguyen/vascular-v1), the software factory
 monorepo. This repo acts as the training layer that turns agent episodes into better
 checkpoints.
 
@@ -63,7 +63,7 @@ and serves the same model on the other GPU for rollouts.
 Install from vascular, which puts the episode runner marrow imports beside it:
 
 ```bash
-git clone --recursive https://github.com/BaoTNguyen/vascular && cd vascular/marrow
+git clone --recursive https://github.com/BaoTNguyen/vascular-v1 vascular && cd vascular/marrow
 uv sync                          # plus torch/trl/peft/bitsandbytes
 uv pip install vllm              # rollout serving (GRPO, and serving a checkpoint as an agent);
                                  # `uv run` keeps it, a plain `uv sync` removes it
